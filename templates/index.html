@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список работ</title>
+</head>
+<body>
+    <h1>Доступные работы</h1>
+    <ul>
+        {% for job in jobs %}
+        <li><a href="{{ url_for('job_detail', job_id=job.id) }}">{{ job.work }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

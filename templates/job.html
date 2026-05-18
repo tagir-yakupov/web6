@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ job.work }}</title>
+</head>
+<body>
+    <h1>{{ job.work }}</h1>
+    <p>ID: {{ job.id }}</p>
+    <p>Исполнитель (user_id): {{ job.user_id }}</p>
+    <p>Описание: {{ job.description or 'Не указано' }}</p>
+    <a href="{{ url_for('index') }}">Вернуться к списку</a>
+</body>
+</html>
